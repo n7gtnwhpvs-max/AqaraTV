@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ru.aqara.tv'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'ru.aqara.tv'
+        minSdk 23
+        targetSdk 28
+        versionCode 2
+        versionName '0.2-rtsp-player'
+    }
+}
+
+dependencies {
+    implementation 'androidx.media3:media3-exoplayer:1.4.1'
+    implementation 'androidx.media3:media3-exoplayer-rtsp:1.4.1'
+    implementation 'androidx.media3:media3-ui:1.4.1'
+}
